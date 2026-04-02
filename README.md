@@ -7,8 +7,7 @@ I'm a **Full-Stack Software Engineer** with 3+ years of experience, currently ob
 
 ### 🛠️ What I'm working on
 * 🚀 **[MakeAIReel.com](https://makeaireel.com)**: Building an AI-powered SaaS that automates the tedious parts of music video editing (Beat-syncing, dynamic captions, and AI-visuals).
-* 🎬 **Open Source**: Actively contributing to **Remotion** (React-based video framework). Currently working on Studio UI enhancements.
-
+* 🎬 **Open Source**: Actively start contributing to open-source projects. Let's see 😎  
 ---
 
 ### 🧰 Tech Stack & Tools
