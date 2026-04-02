@@ -1,7 +1,7 @@
 # Hi there, I'm Shubham (aka bugscreater) 👋 
 
 ### 👨‍💻 I build products, not just projects.
-I'm a **Full-Stack Software Engineer** with 3+ years of experience, currently obsessing over programmatic video and Generative AI. When I'm not debugging code, I'm probably producing beats in **FL Studio**.
+I'm a **Full-Stack Software Engineer** with 3+ years of experience, currently obsessing over programmatic video and Generative AI. When I'm not debugging code, I'm probably producing music in **FL Studio**.
 
 ---
 
